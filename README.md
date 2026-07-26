@@ -1,4 +1,4 @@
-# Welcome wanderer to my profile.
+# Welcome wanderer,
 
 I'm Zancx, a developer & engineer in AI. I work on optimising models for slow, old (to-date) enterprise machines such as Dell R710's and older HP desktops.
 
