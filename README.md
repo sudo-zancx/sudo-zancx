@@ -3,7 +3,9 @@
 I'm Zancx, a developer & engineer in AI. I work on optimising models for slow, old (to-date) enterprise machines such as Dell R710's and older HP desktops.
 
 ## My best work?
-Engineering a pipeline for local model called Qwen3-30B to run at 20 tok/s utilising MoE technology.
+> Engineering a pipeline for local model called Qwen3-30B to run at 20 tok/s utilising MoE technology.
+
+> Creating a Mesh System which connects several computers together, all sharing and utilising eachothers power and different specialised abilities to run AI, Example: Dell R710 - Mac Mini M4 - Desktop with RTX 2060.
 
 ## Things to know
 
