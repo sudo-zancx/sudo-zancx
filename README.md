@@ -9,6 +9,6 @@ I'm Zancx, a developer & engineer in AI. I work on optimising models for slow, o
 
 ## Things to know
 
-I love Rick and Morty
-I love sound systems (5.1, Dolby Atmos, etc.)
-Undoubtably the best film I've ever watched is War Machine (yes the stupid war film with the Reacher in it)
+> - I love Rick and Morty
+> - I love sound systems (5.1, Dolby Atmos, etc.)
+> - Undoubtably the best film I've ever watched is War Machine (yes the stupid war film with the Reacher in it)
