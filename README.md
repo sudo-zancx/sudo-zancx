@@ -15,6 +15,7 @@ Reproducible optimization suite, source patches, 5-run benchmarks, and Windows `
 - Custom packed-integer AVX2 NVFP4 kernel, swap de-thrashing, DFlash2 `T=16` calibration, and dual-256K Elastic KV support
 
 ### Upstream Contributions to [`jesdga95/basalt`](https://github.com/jesdga95/basalt)
+- **[PR #2508](https://github.com/jesdga95/basalt/pull/2508):** *Official #1 Windows RTX 5070 `community-1` benchmark* (`369.0 tok/s` overall decode, `526.6` struct, `210.8` conv, `9,312 tok/s` 64K prefill on Ryzen 9 9900X + PCIe 5.0)
 - **[PR #2507](https://github.com/jesdga95/basalt/pull/2507):** *Bitwise-exact (`std::memcmp == 0`) AVX-512 `TokBlk` pre-packing, hoisted sign mask, and adaptive SIMD UE4M3 scale decode in `nvfp4_avx512.cpp`* (`-8.92%` T=1 to **`-12.09%`** T=8 gate/up latency on Ryzen 9 9900X, 46/46 tests passing)
 - **[PR #2479](https://github.com/jesdga95/basalt/pull/2479):** *Bitwise-exact (`std::memcmp == 0`) vectorized UE4M3 scale decode & parallel abs LUT in `nvfp4_avx2_rows.inc`* (`-32.4%` T=1 / `-39.5%` T=2 gate/up kernel latency, 24/24 tests passing)
 - **[Issue #2435](https://github.com/jesdga95/basalt/issues/2435#issuecomment-7658187773):** *Empirical DFlash2 norm-calibration & acceptance-rate audit* (`4.92 → 6.27 tok/win`, `+27.4%`)
