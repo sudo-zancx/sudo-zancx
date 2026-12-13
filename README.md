@@ -19,7 +19,7 @@ Reproducible optimization suite, source patches, 5-run benchmarks, and Windows `
 - **[Issue #2435](https://github.com/jesdga95/basalt/issues/2435#issuecomment-7658187773)** — *Empirical DFlash2 norm-calibration & acceptance-rate audit* (`4.92 → 6.27 tok/win`, `+27.4%`)
 
 ### Earlier Builds & Distributed Lab
-> Engineering a local inference pipeline for **Qwen3-30B** at 20 tok/s on constrained hardware utilizing MoE offloading.
+> Engineering a local inference pipeline for **Qwen3-30B** at 20 tok/s on constrained hardware utilizing MoE offloading. ( On a GPU-less R710 Enterprise Server.. )
 
 > Building a **Mesh System** connecting heterogeneous machines — **Dell R710 · Mac Mini M4 · RTX 2060 Desktop** — sharing compute and specialized strengths for distributed local AI.
 
