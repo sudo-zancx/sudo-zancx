@@ -1,4 +1,4 @@
-# Welcome to my profile, wanderer...
+# Welcome to my profile
 
 I'm **Zancx** — an AI systems & inference optimization engineer pushing local MoE LLMs way past what consumer and old enterprise hardware is supposed to do.
 
